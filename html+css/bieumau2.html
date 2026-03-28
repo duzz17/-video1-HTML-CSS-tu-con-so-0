@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORM 2</title>
+    <style></style>
+  </head>
+  <body>
+    <h1>Đơn gia nhập hội fan cuồng đội tuyển bóng đá việt nam</h1>
+    <p>
+      Chào mừng bạn đến với hội của những trái tim đỏ rực , cháy hêt mình vì màu
+      cờ sắc áo
+    </p>
+    <!-- FORM -->
+    <form action="">
+      <!-- họ và tên -->
+      <label for="fullname">
+        Họ và tên(Nhập đúng để chúng tôi gọi bạn đi bão nha):
+      </label>
+      <input
+        type="text"
+        name="fullname"
+        id="fullname"
+        placeholder="VD:Nguyen van toan"
+        required
+        size="30"
+      />
+      <br />
+      <br />
+      <label for="email">Email để nhận linh xem bóng đá chất lượng cao</label>
+      <input
+        type="email"
+        name="email"
+        id="email"
+        placeholder="VD:mktikcode@gmail.com"
+        required
+        size="30"
+      />
+      <br />
+      <br />
+      <!-- story -->
+      <label for="story">Mô tả cảm xúc khi Việt Nam ghi bàn phút 90+</label>
+      <br />
+      <textarea
+        name="story"
+        id="story"
+        placeholder="Gõ thật lòng, đừng giấu cảm xúc"
+        rows="5"
+        cols="50"
+        spellcheck
+      ></textarea>
+      <br /><br />
+      <!-- giới tính -->
+      <fieldset>
+        <legend>Giới tính của bạn(để chia chỗ ngồi trên xe đi bão)</legend>
+        <label for="male">
+          <input type="radio" name="gender" id="male" value="male" />
+          Nam
+        </label>
+        <br /><br />
+        <label for="female">
+          <input type="radio" name="gender" id="female" value="female" />
+          Nữ
+        </label>
+        <br /><br />
+        <label for="other">
+          <input type="radio" name="gender" id="other" value="other" />
+          Other
+        </label>
+      </fieldset>
+      <br /><br />
+      <!-- Vị trí đá yêu thích -->
+      <label for="position"
+        >Bạn thích chơi ở vị trí nào trên sân bóng
+        <select name="position" id="position">
+          <option value="tiền đạo">Tiền đạo(ghi bàn làm người hùng)</option>
+          <option value="thủ môn">Thủ môn(siêu anh hùng giấu mặt)</option>
+          <option value="hậu vệ">Hậu vệ(chặn mọi pha tấn công)</option>
+          <option value="tiền vệ">Tiền vệ(Đầu tàu chuyền bóng)</option>
+        </select>
+      </label>
+      <br />
+      <br />
+      <!-- Mức độ fan cuồng -->
+      <label for="fan-level">Mức độ fan cuồng của bạn từ 1 đến 10</label>
+      <input
+        type="number"
+        id="fan-level"
+        name="fan-level"
+        min="1"
+        max="10"
+        step="1"
+      />
+      <br /><br />
+      <label for="favorite-player">Cầu thủ yêu thích nhất</label>
+      <input
+        type="text"
+        id="favorite-player"
+        name="favorite-player"
+        list="players"
+      />
+      <datalist id="players">
+        <option value="Quang Hải">Quang Hải</option>
+        <option value="Xuân Son">Xuân Son</option>
+        <option value="Quế Hải">Quế Hải</option>
+        <option value="Văn Lâm">Văn Lâm</option>
+        <option value="Công Phượng">Công Phượng</option>
+        <option value="Duy Mạnh">Duy Mạnh</option>
+      </datalist>
+
+      <br /><br />
+      <!-- cam kết -->
+      <p>
+        <b
+          >Bạn có cam kết không quay lưng khi đội tuyển thi đấu không được
+          tốt?</b
+        >
+      </p>
+      <label for="agree">Tôi cam kết</label>
+      <input type="checkbox" id="agree" name="agree" checked />
+      <br /><br />
+      <!-- nút button -->
+      <button type="submit">Gửi đơn (Chuẩn bị đi bão thôi)</button>
+      <button type="reset">Xóa hết</button>
+    </form>
+  </body>
+</html>

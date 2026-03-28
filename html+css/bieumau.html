@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THẺ FORM</title>
+    <style>
+      b {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>THẺ FORM</h1>
+    <!-- <p>
+      Trong HTML thẻ form được sử dụng để tạo các biểu mẫu như đăng nhập, thanh
+      toán, gia nhập thành viên,...
+    </p> -->
+    <h2>FORM ĐĂNG NHẬP ĐƠN GIẢN</h2>
+    <form>
+      <label for="email">Email:</label>
+      <br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Nhập email vào đây:"
+        required
+      />
+
+      <br />
+      <br />
+
+      <label for="password">Mật khẩu:</label>
+      <br />
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Nhập mật khẩu vào đây:"
+        required
+      />
+
+      <br />
+      <br />
+      <label for="remember-password">
+        Nhớ mật khẩu
+        <input
+          type="checkbox"
+          name="remember-password"
+          id="remember-password"
+        />
+      </label>
+      <br />
+      <button>Đăng Nhập</button>
+    </form>
+    <!-- <p>
+      Thuộc tính quan trọng của thẻ <b><i>input</i></b> chính là thẻ
+      <b><i>name=""</i></b> thông thường thuộc tính <b><i>name</i></b> thường
+      giống với giá trị của <b><i>id</i></b>
+    </p> -->
+    <!-- <div>
+      Lí do trong một thẻ <b><i>input</i></b> có cả 2 thuộc tính song song
+      <b><i>name</i></b> và <b><i>id</i></b>
+      <ul>
+        <li>
+          Cả <b><i>name</i></b> và <b><i>id</i></b> trong thẻ
+          <b><i>input</i></b> được sử dụng để định danh
+        </li>
+        <li>điểm khác biệt là:</li>
+        <li>
+          <b><i>name</i></b> được sử dụng để nhận diện thông tin trong
+          <b><i>FORM</i></b> trong khi <b><i>id</i></b> được sử dụng để nhận
+          diện phần tử trong trang <b><i>HTML</i></b>
+        </li>
+        <li>
+          <p>
+            Đối với thuộc tính <b><i>name="email"</i></b> input người dùng nhập
+            vào sẽ được gán giá trị cho email. Ví dụ người dùng nhập vào ô inpu
+            là <b><i>ducn69279@gmail.com</i></b> thì lúc này
+            email="ducn69279@gmail.com"
+          </p>
+          <p>
+            Đối với thuộc tính <b><i>id</i></b> chúng được sử dụng để liên kết
+            vơi các thẻ khác thông qua thuộc tính <b><i>for=""</i></b> của các
+            thẻ khác
+          </p>
+        </li>
+      </ul>
+    </div> -->
+    <!-- <p>
+      Để tạo một nhãn dán trong HTML ta sử dụng thẻ <b><i>label</i></b> để hiện
+      thị ngay bên cạnh kế bên ô nhập, thêm một chức năng nữa của nhãn là khi ấn
+      vào nội dung của ô nhãn nó sẽ kích hoạt ô nhập
+    </p>
+    <p>
+      Thêm nữa thẻ <b><i>input</i></b> còn có một thuộc tính
+      <b><i>placeholder=""</i></b> nội dung của thuộc tính này sẽ được hiện
+      trong ô nhập input và sẽ biến mất khi người dùng nhập nội dung vào
+    </p>
+    <p>
+      Ngoài ra một thuộc tính quan trọng nữa thường được sử dụng trong thẻ
+      <b><i>input</i></b> là thuộc tính <b><i>required</i></b> thuộc tính này
+      giúp nhắc cho người dùng biết rằng không được bỏ trống ô nhập văn bản,
+      thêm thuộc tính này giúp cho thẻ input phải đảm bảo được nhập nếu không
+      <b><i>form</i></b> sẽ không gửi dữ liệu đi
+    </p>
+    <p>
+      Ngoài ra thuộc tính <b><i>for=""</i></b> của thẻ <b><i>label</i></b> được
+      dùng để liên kết với một phần tử của FORM, thường là thẻ
+      <b><i>input</i></b>
+    </p>
+    <p>
+      Một lưu ý quan trọng giữa thẻ <b><i>LABEL</i></b> và thẻ
+      <b><i>ĐƯỢC LIÊN KẾT</i></b> thuộc tính <b><i>for="???"</i></b> và thuộc
+      tính <b><i>id="???"</i></b> phải trùng nhau thì sẽ được kích hoạt
+    </p>
+    <p>
+      Có 2 thuộc tính quan trọng nhất của thẻ form là <b><i>action=""</i></b> và
+      <b><i>method=""</i></b> 2 thuộc tính này điều khiển các hành vi của form
+    </p>
+    <p>
+      để cho phép người dùng nhập dữ liệu chúng ta sử dụng thẻ
+      <b><i>input</i></b> với thuộc tính <b><i>type="text"</i></b>
+    </p>
+    <p>
+      Thuộc tính <b><i>type=""</i></b> của thẻ input xác đinh loại dữ liệu người
+      dùng có thể nhập vào, ngoài ra thuộc tính <b><i>type</i></b> còn xác định
+      cách trình duyệt hiển thị và xử lý input
+    </p> -->
+
+    <h3>
+      CÁC VÍ DỤ VỀ THUỘC TÍNH <b><i>TYPE</i></b>
+    </h3>
+    <ul>
+      <li>
+        <input type="text" name="" id="" />
+      </li>
+      <li>
+        nếu giá trị của thuộc tính <b><i>type="text"</i></b> thì input sẽ là một
+        ô nhập dữ liệu đầu vào đơn giản
+      </li>
+      <li>
+        <input type="number" />
+      </li>
+      <li>
+        còn nêu giá trị của thuộc tính <b><i>type="number"</i></b> thì input sẽ
+        là một ô nhập dữ liệu chỉ là những con số
+      </li>
+      <li>
+        <input type="button" name="button" value="button" />
+      </li>
+      <li>
+        Đối với thẻ input có thuộc tính <b><i> có type="button"</i></b> sẽ có
+        thêm 2 giá trị thường được sử dụng nữa là thuộc tính
+        <b><i>name=""</i></b> và thuộc tính <b><i>value=""</i></b>
+      </li>
+      <li>
+        <input type="checkbox" name="checkbox" />
+      </li>
+      <li>
+        Đối với thẻ input có thuộc tính <b><i>type="checkbox"</i></b> cũng sẽ có
+        thêm 1 thuộc tính nữa là <b><i>name=""</i></b> nhằm giúp cho thẻ input
+        này có thêm sự xác định
+      </li>
+      <li>
+        <input type="color" name="color" />
+      </li>
+      <li>
+        Đối với thẻ input có thuộc tính <b><i>type="color"</i></b> cũng sẽ có
+        thuộc tính <b><i>name=""</i></b> nằm giúp thẻ input này có tính xác định
+        đồng thời sử dụng được trong backend
+      </li>
+      <li>
+        <input type="email" name="" id="" />
+      </li>
+      <li>
+        Đối với thuộc tính <b><i>type="email"</i></b> trình duyệt sẽ kiểm tra
+        giúp phần nội dung được nhập vào có đúng định dạng email hay không
+      </li>
+      <!-- <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li> -->
+      <li>...</li>
+      <li>Còn nhiều thuộc tính nữa</li>
+    </ul>
+  </body>
+</html>

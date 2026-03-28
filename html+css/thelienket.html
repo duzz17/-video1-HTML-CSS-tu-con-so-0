@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>thẻ liên kết</title>
+  </head>
+  <body>
+    <h1 style="color: red; font-size: 25px; font-weight: bold">
+      Thẻ liên kết (anchor link tag)
+    </h1>
+    <h2>VÍ DỤ VỀ THẺ LIÊN KẾT</h2>
+
+    <!-- 
+    THẺ TẠO LIÊN KẾT (ANCHOR LINK TAG)    
+    -->
+    <a href="https://kenh14.vn/" style="color: black" title="https://kenh14.vn"
+      >Di chuyển đến kênh 14</a
+    >
+    <p style="color: blue">
+      Trong HTML thẻ a được sử dụng để tạo link liên kết để khi mà click vào một
+      link liên kết nó sẽ chuyển đến một trang web khác, hoặc sẽ di chuyển đến
+      một phần khác của dự án, hoặc có thể tải xuống một file
+    </p>
+    <p style="color: blue">
+      Thẻ a có một thuộc tính bắt buộc chính là <b style="color: black">href</b>
+      thuộc tính href này chứa địa chỉ của một đường link hoặc một file mà mình
+      muốn di chuyển đến hoặc một file mà mình muốn tải về
+    </p>
+    <p style="color: blue">
+      ngoài ra thẻ a còn có thuộc tính title thuộc tính này giúp cho khi mà mình
+      di chuyển chuột đến thẻ a nó sẽ hiện ra cái tiêu đề ở phía bên trên thông
+      báo cho người dùng biết đường link này sẽ di chuyển đến đâu
+    </p>
+    <p style="color: blue">
+      thêm nữa nếu như để mặc định của thẻ a sau khi ấn vào thẻ a để chuyển đến
+      một link mới nó sẽ chuyển trang hiện tại đến trang được hướng đến, còn
+      không nếu chúng ta muốn khi ấn vào thẻ a nó sẽ giữ nguyên tab cũ và tự
+      động tạo thêm một tab mới rồi chuyển hướng đến đó
+      <u><b>ta sử dụng thuộc tính target="blank" </b></u>để làm điều này
+    </p>
+    <p style="color: blue">
+      ngoài ra khi sử dụng thuộc tính <u><b>target="blank"</b></u> ta phải sử
+      dụng thêm thuộc tính <u><b>rel="noreferrer noopener"</b></u>
+      lí do ta phải sử dụng thuộc tính trên là để ngăn lỗ hổng bảo mật của trang
+      web
+    </p>
+    <p style="color: blue">
+      Ví dụ nếu như không có thuộc tính <u><b>rel</b></u> trên thì các hacker có
+      thể sử dụng lỗ hổng để khai khác các tài nguyên của trang tab cũ. vì lí do
+      đó cho nên khi sử dụng thuộc tính target phải có thuộc tính rel đi song
+      song
+    </p>
+    <!-- 
+        VÍ DỤ VỀ THẺ TẢI XUỐNG
+    -->
+    <h2>VÍ DỤ VỀ THẺ TẢI XUỐNG</h2>
+    <a href="./assets/babythree1.jpg" download="babythree.png"
+      >tải hình ảnh babythree</a
+    >
+    <p style="color: blue">
+      để có thể tải một file hay một ảnh sau khi ấn vào thẻ a ta phải sử dụng
+      thêm một thuộc tính nữa tên là <u><i>download=""</i></u>
+    </p>
+    <p style="color: blue">
+      bên trong thẻ <u><i>download=""</i></u> sẽ phải là tên của ảnh muốn tải
+      xuống(có thể đặt tên nào cũng được) và đuôi đúng định dạng muốn tải như ví
+      dụ bên trên
+    </p>
+  </body>
+</html>

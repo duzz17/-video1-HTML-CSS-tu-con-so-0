@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THẺ VIDEO(VIDEO TAG)</title>
+    <style>
+      b {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>THẺ VIDEO(VIDEO TAG) CÁCH VIẾT CƠ BẢN</h1>
+    <p style="font-size: 24px;color: red;">video src="./assets/video.mp4" type="video/mp4" controls></video</p>
+    <!-- 
+        THẺ VIDEO (VIDEO TAG)
+    -->
+    <video src="./assets/video.mp4" type="video/mp4" controls height="250px"></video>
+    <ul style="font-weight: bold">
+      CÁC THUỘC TÍN CỦA THẺ VIDEO
+      <li style="color: blue">
+        Thuộc tính <i><b>src=""</b></i> là nơi chứa nguồn của video
+      </li>
+      <li style="color: blue">
+        thuộc tính <i><b>type=""</b></i> là nơi khai báo định dạng của video
+      </li>
+      <li style="color: blue">
+        thuộc tính <i><b>controls</b></i> giúp video có thêm các nút điều khiển
+        như tăng, giảm, phóng to thu nhỏ âm lượng,..
+      </li>
+      <li style="color: blue">
+        Ngoài ra còn có thuộc tính <b><i>autoplay</i></b> thuộc tính này
+      </li>
+      <li style="color: blue">
+        thuộc tính <b><i>loop</i></b> giúp cho video lặp lại liên tục
+      </li>
+      <li style="color: blue">
+        thuộc tính <b><i>muted</i></b> được dùng để tắt tiếng video
+      </li>
+      <li style="color: blue">ngoài ra ta có thể sử dụng thuộc tính
+        <b><i>poster=""</i></b> bên trong sẽ là nguồn ảnh, để có thể giúp hiện
+        ra ảnh trước khi video được bấm chạy ngoài ra thuộc tính này giúp cho 
+        khi video bị lỗi hình ảnh vẫn được hiển thị 
+      </li>
+      <li style="color: blue"></li>
+      <li style="color: blue"></li>    
+    </ul>
+    <h1>THẺ VIDEO(VIDEO TAG) CÁCH NÂNG CAO</h1>
+    <p style="color: red;font-size: 24px;font-weight: bold;">thẻ video bên ngoài và nhiều thẻ source bên trong</p>
+    <video poster="./assets/video_cover.png" controls height="250px">
+        <source src="./assets/video.webm" type="video/webm" />
+        <source src="./assets/video.mp4" type="video/mp4"/>
+    </video>
+    <p style="font-size: 24px;color: red;">việc có nhiều thẻ source bên trong giúp làm cho video hiện được trên 
+        bất kì nền tảng trình duyệt nào
+    </p>
+    <p style="font-size: 24px;color: red;">ví dụ như nếu coccoc không hỗ trợ webm hoặc video đầu bị lỗi thì nó sẽ tự động
+     chuyển tới source dự phòng bên dưới để đảm bảo video vẫn được chạy</p>
+  </body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THẺ DANH SÁCH (LIST TAG)</title>
+    <style>
+      h2 {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>THẺ DANH SÁCH (LIST TAG)</h1>
+    <ul>
+      TRONG HTML TA CÓ THỂ TẠO RA 3 LOẠI DANH SÁCH
+      <li>danh sách có thứ tự</li>
+      <li>danh sách không có thứ tự</li>
+      <li>danh sách theo mô tả</li>
+    </ul>
+
+    <h2>DANH SÁCH CÓ THỨ TỰ</h2>
+    <h3>Kế hoạch cho ngày valentine</h3>
+    <ol type="1">
+      <li>Mua quà tặng</li>
+      <li>Hẹn hò lãng mạn</li>
+      <li>
+        Hoạt động sáng tạo
+        <ol type="a">
+          <li>Cùng làm bánh ngọt tại nhà</li>
+          <li>Viết thư tay để thể hiện tình cảm</li>
+          <li>Chụp ảnh kỉ niệm tại Studio</li>
+        </ol>
+      </li>
+    </ol>
+    <h3>
+      Đối với danh sách có thứ tự thuộc tính type có thể mang các giá trị sau :
+      1, a, A, I, i
+    </h3>
+
+    <h2>DANH SÁCH KHÔNG CÓ THỨ TỰ</h2>
+    <h2>Kế hoạch cho ngày valentine</h2>
+    <ul type="list">
+      <li>Mua quà tặng</li>
+      <li>
+        Hẹn hò lãng mạn
+        <ul type="none">
+          <li>Cùng làm bánh ngọt tại nhà</li>
+          <li>Viết thư tay để thể hiện tình cảm</li>
+          <li>Chụp ảnh kỷ yếu tại studio</li>
+        </ul>
+      </li>
+      <li>
+        Hẹn hò lãng mạn
+        <ul type="list">
+          <li>Cùng làm bánh ngọt tại nhà</li>
+          <li>Viết thư tay để thể hiện tình cảm</li>
+          <li>Chụp ảnh kỷ yếu tại studio</li>
+        </ul>
+      </li>
+      <li>
+        Hẹn hò lãng mạn
+        <ul type="circle">
+          <li>Cùng làm bánh ngọt tại nhà</li>
+          <li>Viết thư tay để thể hiện tình cảm</li>
+          <li>Chụp ảnh kỷ yếu tại studio</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h3>
+      Đối với danh sách không có thứ tự thuộc tính type="" có những loại sau:
+      <ul>
+        <li>None được dùng để loại bỏ những gạch đầu dòng</li>
+        <li>list được dùng để hiện chấm đen</li>
+        <li>circle được dùng để hiện chấm tròn trắng rỗng ruột</li>
+      </ul>
+    </h3>
+
+    <h2>THẺ DANH SÁCH MÔ TẢ</h2>
+    <h2>Kế hoạch cho ngày valentine</h2>
+    <dl>
+      <dt>Mua quà tặng</dt>
+      <dd>Mua gấu bông</dd>
+      <dd>Hoa</dd>
+      <dt>Hẹn hò lãng mạn</dt>
+      <dd>Xem phim</dd>
+      <dd>Ăn uống</dd>
+      <dt>Hoạt động sáng tạo</dt>
+      <dd>Cùng làm bánh ngọt tại nhà</dd>
+      <dd>Viết thư tay để thể hiện tình cảm</dd>
+      <dd>Chụp ảnh kỉ niệm tại studio</dd>
+    </dl>
+  </body>
+</html>
